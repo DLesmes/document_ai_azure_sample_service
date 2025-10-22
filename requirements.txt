@@ -1,0 +1,12 @@
+# Azure Document Intelligence SDK
+azure-ai-formrecognizer>=3.3.0,<4.0.0
+azure-core>=1.30.0,<2.0.0
+
+# Environment configuration
+python-dotenv>=1.0.1,<2.0.0
+
+# Retry logic
+tenacity>=8.2.3,<9.0.0
+
+# Type hints for Python 3.12
+typing-extensions>=4.12.2
